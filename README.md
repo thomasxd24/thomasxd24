@@ -35,6 +35,11 @@ Self-hosted on my own Proxmox node, shipped by CI to Docker:
 
 ![Stack](https://skillicons.dev/icons?i=kubernetes,docker,gitlab,githubactions,linux,nginx,cloudflare,ts,nodejs,react,rust,java,cs,postgres,sqlite&perline=15)
 
-Also: Liferay, Rancher, Proxmox, MCP, Playwright. ITIL v4 certified.
+Also: Liferay, Rancher, Proxmox, MCP, Playwright.
+
+## Certifications
+
+- **ITIL 4 Foundation**, PeopleCert (Nov 2026)
+- **Building Enterprise Websites with Liferay**, Liferay (Jun 2026)
 
 <sub>🇫🇷 Français · 🇬🇧 English · 粵語 / 普通话 · ภาษาไทย</sub>
